@@ -22,6 +22,9 @@ function world() {
   g(root, ['init', '-q', '--bare', '-b', 'main', remote]);
   g(root, ['--git-dir', remote, 'config', 'uploadpack.allowAnySHA1InWant', 'true']);  // as the service allows a fetch by hash
   g(work, ['init', '-q', '-b', 'main']);
+  // The hooks clear GIT_* before simulating another writer's commit.
+  g(work, ['config', 'user.name', 'Fixture Writer']);
+  g(work, ['config', 'user.email', 'writer@example.invalid']);
   mkdirSync(join(work, 'lean/PEqualNP/Outside'), { recursive: true });
   writeFileSync(join(work, 'README'), 'base\n');
   writeFileSync(join(work, P(1)), 'theorem a : True := trivial\n');

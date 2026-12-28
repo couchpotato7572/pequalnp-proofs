@@ -29,6 +29,7 @@
 #   that base is main's tip, or the imports are unchanged since.
 # No secret is used anywhere: the run's own read-only token, in the API steps only.
 name: library-build
+run-name: "library-build · ${{ github.event_name }} · ${{ github.ref_name }} · ${{ inputs.pr }}"
 
 on:
   workflow_dispatch:

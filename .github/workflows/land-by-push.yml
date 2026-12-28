@@ -8,6 +8,7 @@
 # intake then lands by today's squash path. Nothing fetched here is checked out, built or run: git plumbing only,
 # in a bare store, object checking on, hooks off.
 name: land-by-push
+run-name: "land-by-push · ${{ github.event_name }} · ${{ github.ref_name }}"
 
 on:
   workflow_dispatch:

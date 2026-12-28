@@ -4,6 +4,7 @@
 # tick here proves nothing by itself. It is a quick answer for the author. The verdict that
 # counts comes from authoritative.yml, which runs from the base branch only.
 name: advisory
+run-name: "advisory · ${{ github.event_name }} · ${{ github.ref_name }} · ${{ inputs.pr }}"
 
 # NOT RUN ON PULL REQUESTS (26 Nov 2026). For a pull request from outside this run always waited for an
 # approval that is never given (nobody approves a run of an outside pull request), so it never ran and read

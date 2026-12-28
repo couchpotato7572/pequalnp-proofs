@@ -13,6 +13,7 @@
 # that imports an outside proof can never be a listed import (the guard refuses it). A file that
 # builds on outside proofs imports the outside modules themselves, and the gap lists them.
 name: authoritative
+run-name: "authoritative · ${{ github.event_name }} · ${{ github.ref_name }} · ${{ inputs.pr }}"
 
 on:
   workflow_dispatch:
